@@ -1,0 +1,4 @@
+2026-02-22 21:19:49 [INFO] Thread 1 info
+2026-02-22 21:19:49 [WARNING] Thread 2 warning
+2026-02-22 21:19:49 [ERROR] Thread 1 error
+2026-02-22 21:19:49 [ERROR] Thread 2 error
